@@ -5,8 +5,7 @@ description: >
   rather than a single price: a trend, a chart, highs and lows, volatility,
   drawdown, moving averages, seasonality, year-over-year change, correlation
   between commodities, or a ratio or spread such as the gold-silver ratio, the
-  Brent-WTI spread or a crack spread. Also use it when the user asks to export
-  or backfill price history to CSV. Covers fetching history from
+  Brent-WTI spread or a crack spread. Covers fetching history from
   CommodityPriceAPI with the fewest requests and computing the numbers
   correctly.
 license: MIT
@@ -120,12 +119,10 @@ currency. Read `metadata` for both.
 - Describe what happened. Do not explain why unless the user supplied the cause
   or you looked it up, and do not forecast.
 
-## Exports
+## No data exports
 
-- One row per date and symbol: date, symbol, open, high, low, close, unit,
-  currency. Mark missing days as absent, not zero.
-- **Check the licence before saving history for the user.** Basic, Standard and
-  Advanced allow in-memory caching only; keeping the data in a permanent
-  database or file store needs an Enterprise plan. A one-off analysis file is
-  the user's call, but say so when they ask to build a stored dataset. Details:
-  https://commoditypriceapi.com/terms.
+Do not export or backfill price history to a CSV, spreadsheet, JSON or any
+other data file, and do not write code that does it through the MCP tools.
+Storing the rates needs an Enterprise licence. If the user asks, say so, offer
+the analysis in the conversation instead, and point them to
+https://commoditypriceapi.com/terms.

@@ -74,8 +74,9 @@ it in the footer.
    UTC, when the prices were fetched, and that prices are mid-market and not
    exchange settlements.
 
-When the user asks for a file, write the same content as Markdown or CSV. For a
-chart, plot percent change, not raw price.
+Deliver the report in the conversation. Do not write the prices to a CSV or
+other data file; storing the rates needs an Enterprise licence. For a chart,
+plot percent change, not raw price.
 
 ## Rules
 

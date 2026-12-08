@@ -21,7 +21,7 @@ historical rates, time series, fluctuation, the symbol list, and account usage.
 |---|---|
 | `commoditypriceapi-platform` | Any price lookup: picking the right symbol and tool, plan limits, request quota, reading results, handling errors. |
 | `commodity-market-report` | Daily, weekly or monthly briefings on a set of commodities. |
-| `commodity-price-analysis` | Trends, volatility, drawdown, correlation, ratios and spreads, CSV exports. |
+| `commodity-price-analysis` | Trends, volatility, drawdown, correlation, ratios and spreads. |
 | `commodity-futures-curve` | Forward curves, contango and backwardation, calendar spreads, contract months and expiry. |
 | `commodity-unit-conversion` | Prices per gram, tola, karat, kilogram, tonne or litre; valuing gold and silver by weight; currency. |
 | `commoditypriceapi-integration` | Writing code against the REST API: authentication, request budgeting, caching, errors, licence terms. |
