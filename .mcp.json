@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "commoditypriceapi": {
+      "type": "http",
+      "url": "https://mcp.commoditypriceapi.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "commoditypriceapi",
+  "displayName": "CommodityPriceAPI",
+  "description": "Live, intraday and historical prices for 520+ commodity symbols (metals, energy, agriculture and dated futures) from CommodityPriceAPI, with skills for price lookups, market reports, analysis, futures curves, unit conversion and API integration.",
+  "version": "1.0.0",
+  "author": {
+    "name": "CommodityPriceAPI",
+    "url": "https://commoditypriceapi.com"
+  },
+  "homepage": "https://commoditypriceapi.com/integrations/mcp",
+  "license": "MIT",
+  "keywords": ["commodities", "gold", "silver", "oil", "futures", "prices", "market-data", "finance"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://commoditypriceapi.com/docs",
+  "supportUrl": "https://commoditypriceapi.com/support",
+  "privacyPolicyUrl": "https://commoditypriceapi.com/privacy-policy",
+  "termsOfServiceUrl": "https://commoditypriceapi.com/terms"
+}
