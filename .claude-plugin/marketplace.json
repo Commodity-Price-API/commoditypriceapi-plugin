@@ -1,0 +1,15 @@
+{
+  "name": "commoditypriceapi",
+  "description": "The official CommodityPriceAPI plugin for Claude: live and historical commodity prices through the hosted MCP server, plus six skills.",
+  "owner": {
+    "name": "CommodityPriceAPI",
+    "url": "https://commoditypriceapi.com"
+  },
+  "plugins": [
+    {
+      "name": "commoditypriceapi",
+      "source": "./",
+      "description": "Live, intraday and historical prices for 520+ commodity symbols from CommodityPriceAPI, with skills for price lookups, market reports, analysis, futures curves, unit conversion and API integration."
+    }
+  ]
+}

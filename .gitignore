@@ -3,7 +3,22 @@
 Thumbs.db
 .idea/
 .vscode/
+*.swp
+
+# Secrets: the plugin needs none, so never commit any
+*.pem
+*.key
+
+# Claude Code local state
+.claude/settings.local.json
+.claude/worktrees/
+
+# Plugin eval output
+evals/results/
 
 # Logs and temp
 *.log
 tmp/
+
+# Packaged builds
+*.zip

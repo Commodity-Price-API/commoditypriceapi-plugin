@@ -28,7 +28,11 @@ historical rates, time series, fluctuation, the symbol list, and account usage.
 
 ## Setup
 
-1. Install the plugin.
+1. Install the plugin in Claude Code:
+
+   ```
+   /plugin install commoditypriceapi --marketplace Commodity-Price-API/commoditypriceapi-plugin
+   ```
 2. Open your MCP servers list (`/mcp` in Claude Code), choose
    `commoditypriceapi`, and sign in.
 3. Enter your CommodityPriceAPI key on the sign-in page.
